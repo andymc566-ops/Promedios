@@ -1,13 +1,13 @@
-﻿Sistema de Cálculo de Promedios
+﻿# Sistema de Cálculo de Promedios
 
- Descripción
+## Descripción
 
 Este proyecto consiste en una aplicación de consola desarrollada en "C++" que permite ingresar una cantidad determinada de notas, calcular la suma total, obtener el promedio y determinar el estado académico del estudiante de acuerdo con el resultado obtenido.
 
-El programa también incluye un menú interactivo que permite al usuario seleccionar diferentes opciones mediante una estructura de control `switch`.
+El programa también incluye un menú interactivo que permite al usuario seleccionar diferentes opciones mediante una estructura de control switch.
 
 
- Objetivo
+## Objetivo
 
 Desarrollar un programa funcional en "C++" aplicando estructuras de programación como:
 
@@ -17,7 +17,7 @@ Desarrollar un programa funcional en "C++" aplicando estructuras de programació
 - Estructuras de selección (switch)
 - Validación de datos
 
-Funcionalidades
+## Funcionalidades
 
 - Ingreso de la cantidad de notas.
 - Validación de notas entre "0 y 10".
@@ -30,49 +30,35 @@ Funcionalidades
 - Menú interactivo mediante "switch".
 
 
- Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
-- Lenguaje: C++
-- 
-- Editor: Visual Studio Code
-- 
-- Compilador: GCC / MinGW (g++)
+- **Lenguaje:** C++
+- **Editor:** Visual Studio Code
+- **Compilador:** GCC / MinGW (g++)
 
- Estructura del Proyecto
+## Estructura del proyecto
 
-text
+```text
 Promedios/
 │
 ├── README.md
+├── FUNCIONES.cpp
+├── program.exe
+└── .gitignore
+```
 
-└── FUNCIONES.cpp
+# *Ejemplo de ejecución*
 
+**Ingrese la cantidad de notas:** 5
 
-Ejecución
+**Nota 1:** 8 \
+**Nota 2:** 9 \
+**Nota 3:** 7 \
+**Nota 4:** 10 \
+**Nota 5:** 6 
 
-Compilar:bash
+**La suma de notas es:** 40
 
-g++ FUNCIONES.cpp -o program.exe
+**El promedio es:** 8
 
-Ejecutar:bash
-program.exe
-
- Ejemplo de ejecución
-
-Ingrese la cantidad de notas: 5
-
-Nota 1: 8
-
-Nota 2: 9
-
-Nota 3: 7
-
-Nota 4: 10
-
-Nota 5: 6
-
-La suma de notas es: 40
-
-El promedio es: 8
-
-Estado: APROBADO
+**Estado:** APROBADO
