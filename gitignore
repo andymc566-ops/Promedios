@@ -1,0 +1,29 @@
+# Ejecutables
+*.exe
+
+# Objetos
+*.o
+*.obj
+
+# Bibliotecas
+*.dll
+*.lib
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Carpeta de compilación
+build/
+
+# Caché
+.cache/
+
+# Archivos generados por CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
